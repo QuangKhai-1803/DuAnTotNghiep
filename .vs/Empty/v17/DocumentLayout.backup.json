@@ -1,0 +1,597 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10445E94-94FC-4862-962B-63021AF49F85}|DAL_Empty\\DAL_Empty.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\dal_empty\\models\\dbcontextapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10445E94-94FC-4862-962B-63021AF49F85}|DAL_Empty\\DAL_Empty.csproj|solutionrelative:dal_empty\\models\\dbcontextapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10445E94-94FC-4862-962B-63021AF49F85}|DAL_Empty\\DAL_Empty.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\dal_empty\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{10445E94-94FC-4862-962B-63021AF49F85}|DAL_Empty\\DAL_Empty.csproj|solutionrelative:dal_empty\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10445E94-94FC-4862-962B-63021AF49F85}|DAL_Empty\\DAL_Empty.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\dal_empty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10445E94-94FC-4862-962B-63021AF49F85}|DAL_Empty\\DAL_Empty.csproj|solutionrelative:dal_empty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\domain\\service\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\domain\\service\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\controllers\\mvcauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\controllers\\mvcauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\domain\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\domain\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\views\\loginaccount\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\loginaccount\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\domain\\service\\statisticservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\domain\\service\\statisticservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\controllers\\colorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\controllers\\colorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\views\\productdetails\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\views\\productdetails\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\views\\productdetails\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\views\\productdetails\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\domaincustomer\\services\\cartcustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\domaincustomer\\services\\cartcustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\domaincustomer\\services\\thanhtoancartidservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\domaincustomer\\services\\thanhtoancartidservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\views\\materials\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\views\\materials\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\views\\supplier\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\views\\supplier\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\adimin\\AppData\\Local\\Temp\\Zalo Temp\\TempDownloads\\ProductsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\domain\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\domain\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\controllers\\origincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\controllers\\origincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\api\\controllers\\materialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DF3ACF-E605-4F87-B670-C9E807D32566}|API\\API.csproj|solutionrelative:api\\controllers\\materialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\controllers\\supplierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\controllers\\supplierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\controllers\\originscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\controllers\\originscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|c:\\long\\datn2\\datn\\moinhat\\moinhat\\stylezone (1)\\stylezone (1)\\stylezone\\mvc\\areas\\admin\\controllers\\materialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DD4804-D274-4A96-960C-73182584A57E}|MVC\\MVC.csproj|solutionrelative:mvc\\areas\\admin\\controllers\\materialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\DAL_Empty\\Program.cs",
+              "RelativeDocumentMoniker": "DAL_Empty\\Program.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\DAL_Empty\\Program.cs",
+              "RelativeToolTip": "DAL_Empty\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:18:57.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Domain\\Service\\CustomerService.cs",
+              "RelativeDocumentMoniker": "API\\Domain\\Service\\CustomerService.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Domain\\Service\\CustomerService.cs",
+              "RelativeToolTip": "API\\Domain\\Service\\CustomerService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:14:09.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T16:12:04.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Program.cs",
+              "RelativeDocumentMoniker": "MVC\\Program.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Program.cs",
+              "RelativeToolTip": "MVC\\Program.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:10:48.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Views\\Account\\Profile.cshtml",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAF4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T16:02:53.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Header.cshtml",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\Shared\\_Header.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Views\\Shared\\_Header.cshtml",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\Shared\\_Header.cshtml",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Views\\Shared\\_Header.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T15:48:59.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwEgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T15:46:19.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Domain\\Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "API\\Domain\\Service\\AuthService.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Domain\\Service\\AuthService.cs",
+              "RelativeToolTip": "API\\Domain\\Service\\AuthService.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAcwNsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T15:44:17.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\DAL_Empty\\appsettings.json",
+              "RelativeDocumentMoniker": "DAL_Empty\\appsettings.json",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\DAL_Empty\\appsettings.json",
+              "RelativeToolTip": "DAL_Empty\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-03T12:47:52.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DbContextApp.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\DAL_Empty\\Models\\DbContextApp.cs",
+              "RelativeDocumentMoniker": "DAL_Empty\\Models\\DbContextApp.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\DAL_Empty\\Models\\DbContextApp.cs",
+              "RelativeToolTip": "DAL_Empty\\Models\\DbContextApp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:48:48.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-03T15:45:45.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\AccountsController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "API\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T15:08:46.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAOYAAAAAAAAAAAAqwBQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T15:45:42.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MVCAuthController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\MVCAuthController.cs",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Controllers\\MVCAuthController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\MVCAuthController.cs",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Controllers\\MVCAuthController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAIwFgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T15:07:07.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Views\\LoginAccount\\Login.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\LoginAccount\\Login.cshtml",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Views\\LoginAccount\\Login.cshtml",
+              "RelativeToolTip": "MVC\\Views\\LoginAccount\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T14:37:03.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAqwJgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:54:07.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\ProductDetails\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Views\\ProductDetails\\Edit.cshtml",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\ProductDetails\\Edit.cshtml",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Views\\ProductDetails\\Edit.cshtml",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAAAMUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T13:50:55.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\ProductDetails\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Views\\ProductDetails\\Create.cshtml",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\ProductDetails\\Create.cshtml",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Views\\ProductDetails\\Create.cshtml",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAAL0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T13:50:03.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CartCustomerService.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\DomainCusTomer\\Services\\CartCustomerService.cs",
+              "RelativeDocumentMoniker": "API\\DomainCusTomer\\Services\\CartCustomerService.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\DomainCusTomer\\Services\\CartCustomerService.cs",
+              "RelativeToolTip": "API\\DomainCusTomer\\Services\\CartCustomerService.cs",
+              "ViewState": "AgIAAAECAAAAAAAAAAAqwC8CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:46:59.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ThanhtoanCartIdServices.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\DomainCusTomer\\Services\\ThanhtoanCartIdServices.cs",
+              "RelativeDocumentMoniker": "API\\DomainCusTomer\\Services\\ThanhtoanCartIdServices.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\DomainCusTomer\\Services\\ThanhtoanCartIdServices.cs",
+              "RelativeToolTip": "API\\DomainCusTomer\\Services\\ThanhtoanCartIdServices.cs",
+              "ViewState": "AgIAAE4BAAAAAAAAAAAqwHwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:46:42.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StatisticService.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Domain\\Service\\StatisticService.cs",
+              "RelativeDocumentMoniker": "API\\Domain\\Service\\StatisticService.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Domain\\Service\\StatisticService.cs",
+              "RelativeToolTip": "API\\Domain\\Service\\StatisticService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwHcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:07:04.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\Materials\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Views\\Materials\\Index.cshtml",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\Materials\\Index.cshtml",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Views\\Materials\\Index.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAJMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T13:00:44.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\Supplier\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Views\\Supplier\\Index.cshtml",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Views\\Supplier\\Index.cshtml",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Views\\Supplier\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T12:59:43.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ColorsController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\ColorsController.cs",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Controllers\\ColorsController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\ColorsController.cs",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Controllers\\ColorsController.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAqwOIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:51:51.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\adimin\\AppData\\Local\\Temp\\Zalo Temp\\TempDownloads\\ProductsController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\Users\\adimin\\AppData\\Local\\Temp\\Zalo Temp\\TempDownloads\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\adimin\\AppData\\Local\\Temp\\Zalo Temp\\TempDownloads\\ProductsController.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\Users\\adimin\\AppData\\Local\\Temp\\Zalo Temp\\TempDownloads\\ProductsController.cs [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:55:39.49Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Domain\\Service\\ProductService.cs",
+              "RelativeDocumentMoniker": "API\\Domain\\Service\\ProductService.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Domain\\Service\\ProductService.cs",
+              "RelativeToolTip": "API\\Domain\\Service\\ProductService.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAqwI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:55:28.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OriginController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Controllers\\OriginController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\OriginController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Controllers\\OriginController.cs",
+              "RelativeToolTip": "API\\Controllers\\OriginController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAqwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:55:03.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAzwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:54:35.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MaterialController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Controllers\\MaterialController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\MaterialController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\API\\Controllers\\MaterialController.cs",
+              "RelativeToolTip": "API\\Controllers\\MaterialController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAqwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:54:17.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SuppliersController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\SuppliersController.cs",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Controllers\\SuppliersController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\SuppliersController.cs",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Controllers\\SuppliersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:52:56.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SupplierController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\SupplierController.cs",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Controllers\\SupplierController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\SupplierController.cs",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Controllers\\SupplierController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAqwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:52:31.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAqwAkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:52:11.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "OriginsController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\OriginsController.cs",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Controllers\\OriginsController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\OriginsController.cs",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Controllers\\OriginsController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAqwLIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:51:08.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MaterialsController.cs",
+              "DocumentMoniker": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\MaterialsController.cs",
+              "RelativeDocumentMoniker": "MVC\\Areas\\Admin\\Controllers\\MaterialsController.cs",
+              "ToolTip": "C:\\long\\DATN2\\DATN\\Moinhat\\Moinhat\\StyleZone (1)\\StyleZone (1)\\StyleZone\\MVC\\Areas\\Admin\\Controllers\\MaterialsController.cs",
+              "RelativeToolTip": "MVC\\Areas\\Admin\\Controllers\\MaterialsController.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAqwM8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:50:49.978Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
